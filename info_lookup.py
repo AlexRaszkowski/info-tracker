@@ -1,4 +1,5 @@
 import json
+from Utils.storage import save_json
 try:
     with open("info.json", "r") as file: # Try's to open info.json file
         data = json.load(file)
@@ -39,9 +40,8 @@ if start == "y":
                 
                 data[name][info_key] = info_value # # Opens Dict, Opens "Name" Section then adds the info key then sets the info value
 
-                with open("info.json", "w") as file: # this opens the info.json file in write mode
-                    json.dump(data, file, indent=4) # Takes info from data dict then saves it to file(info.json) then makes it look pretty with indent=4
-        
+                save_json(data, "info.json")
+
         if menu == "Remove":
             # REMOVE MENU
             while True:
@@ -56,8 +56,7 @@ if start == "y":
                 else:
                     print("Person not found.")
                 
-                with open("info.json", "w") as file:
-                    json.dump(data, file, indent=4)
+                    save_json(data, "info.json")
 
         if menu == "View":
             # VIEW MENU

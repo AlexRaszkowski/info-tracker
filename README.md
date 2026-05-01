@@ -15,6 +15,7 @@ python info_lookup.py
 * Simple Cycleable Menu's
 * Allows Adding/Removing/Viewing info
 * Keeps info stored in separate file
+* Utils Module added allowing reusable functions
 
 ## How it Works
 Uses input() to let the user decide if they would like to Add/Remove/View
