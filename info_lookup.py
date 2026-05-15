@@ -1,12 +1,7 @@
 import json
-from Utils.storage import save_json
-try:
-    with open("info.json", "r") as file: # Try's to open info.json file
-        data = json.load(file)
-except FileNotFoundError: # Only runs if file does not exist
-    with open("info.json", "w") as file: # This creates the file
-        json.dump({}, file) # puts {} in the file that makes it a Dict
-    data = {}
+from Utils.storage import load_json,save_json
+
+data = load_json("info.json")
 
 start = input("Would you like to start? (y/n): ")
 
@@ -56,7 +51,7 @@ if start == "y":
                 else:
                     print("Person not found.")
                 
-                    save_json(data, "info.json")
+                save_json(data, "info.json")
 
         if menu == "View":
             # VIEW MENU

@@ -29,7 +29,6 @@ Uses input() to let the user decide if they would like to Add/Remove/View
 * Add GUI
 * Allow editing existing entries
 * Add Search System
-* Improve Data storage system
 * Better Input Validation + UX
 
 ## License

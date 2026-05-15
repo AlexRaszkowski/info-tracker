@@ -12,5 +12,8 @@ def load_json(filename):
     if not filename.lower().endswith(".json"):
         filename += ".json"
 
-    with open(filename, "r") as file:
-        return json.load(file)
+    try:
+        with open(filename, "r") as file:
+            return json.load(file)
+    except FileNotFoundError:
+        return {}
